@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+.env.production
+.env.development
+coverage/
+storybook-static/
+.vite/
+.cache/
+*.tmp
+Thumbs.db
